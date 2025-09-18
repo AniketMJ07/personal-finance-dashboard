@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Aniket MJ's Finance Dashboard</h1>
+            <div class="dark-mode-switch">
+                <input type="checkbox" id="darkModeToggle" />
+                <label for="darkModeToggle">
+                    <span class="switch"></span>
+                </label>
+            </div>
+
+        </header>
+
+        <div class="balance-card">
+            <div>
+                <h2>Income</h2>
+                <p id="income">₹0</p>
+            </div>
+            <div>
+                <h2>Expenses</h2>
+                <p id="expense">₹0</p>
+            </div>
+            <div>
+                <h2>Balance</h2>
+                <p id="balance">₹0</p>
+            </div>
+        </div>
+
+        <form id="transactionForm">
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <input type="text" id="category" placeholder="Category" required>
+            <input type="number" id="amount" placeholder="Amount" required>
+            <button type="submit">Add Transaction</button>
+        </form>
+
+        <ul id="transactionList"></ul>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

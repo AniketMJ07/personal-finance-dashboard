@@ -1,0 +1,268 @@
+/* General styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+header button {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border: none;
+  background-color: #1d4ed8;
+  color: white;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+header button:hover {
+  background-color: #2563eb;
+}
+
+/* Balance Card */
+.balance-card {
+  display: flex;
+  justify-content: space-around;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  transition: background 0.3s;
+}
+
+.balance-card div h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.balance-card div p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0.2rem 0 0 0;
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+form input, form select, form button {
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+form button:hover {
+  transform: scale(1.05);
+  background-color: #059669;
+}
+
+/* Transaction List */
+#transactionList {
+  list-style: none;
+  padding: 0;
+}
+
+#transactionList li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background: white;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+#transactionList li:hover {
+  transform: scale(1.02);
+}
+
+#transactionList button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 0.2rem 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#transactionList button:hover {
+  background: #dc2626;
+}
+
+.chart-container {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-top: 2rem;
+  transition: background 0.3s;
+}
+
+#transactionList li small {
+  font-size: 0.75rem;
+  color: gray;
+}
+
+#transactionList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  background: white;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+#transactionList li .left {
+  display: flex;
+  flex-direction: column;
+}
+
+#transactionList li .right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+
+/* Dark mode */
+body.dark {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+body.dark .balance-card {
+  background: #1f2937;
+}
+
+body.dark form input, 
+body.dark form select {
+  background: #374151;
+  color: #f3f4f6;
+  border: 1px solid #4b5563;
+}
+
+body.dark #transactionList li {
+  background: #1f2937;
+}
+
+body.dark #transactionList li small {
+  color: #d1d5db; /* light gray in dark mode */
+}
+
+
+body.dark .chart-container {
+  background: #1f2937;
+}
+
+.chart-container h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+
+/* Dark mode switch container */
+.dark-mode-switch {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Hide the checkbox */
+.dark-mode-switch input {
+  display: none;
+}
+
+/* Label as capsule */
+.dark-mode-switch label {
+  width: 60px;
+  height: 30px;
+  background-color: #ddd;
+  border-radius: 30px;
+  position: relative;
+  transition: background-color 0.3s;
+}
+
+/* The moving circle inside the capsule */
+.dark-mode-switch .switch {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform 0.3s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* When checked: move circle and change background */
+.dark-mode-switch input:checked + label {
+  background-color: #1d4ed8;
+}
+
+.dark-mode-switch input:checked + label .switch {
+  transform: translateX(30px);
+}
+
+.filter-date {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-date input, .filter-date button {
+  padding: 0.3rem 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+body.dark .filter-date input, body.dark .filter-date button {
+  background-color: #374151;
+  color: #f3f4f6;
+  border: 1px solid #4b5563;
+}
+
+
+
